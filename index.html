@@ -36,6 +36,7 @@
     </section>
 
     <section id="education">
+      <h2>Education</h2>
       <table>
         <caption>My Academic Background</caption>
         <thead>
@@ -91,14 +92,42 @@
 
     </section>
 
+    <section id="contact">
+      <h2>Contact Me</h2>
+
+      <p>Have a project idea, collaboration opportunity or question?
+        Feel free to get in touch. I would love to hear from you.</p>
+      <form method="post" action="contact.php">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" minlength="3" maxlength="50"
+          required><br><br>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your Email" required><br><br>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Enter the subject of your message" minlength="5"
+          maxlength="100" required><br><br>
+
+        <label for="message">Message</label><br>
+        <textarea id="message" name="message" placeholder="Write your message here..." required minlength="10"
+          maxlength="1000"></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+        <button type="reset">Reset</button>
+
+
+
+      </form>
+
+    </section>
 
 
   </main>
 
 
 
-  <footer id="contact">
-    <h2>Contact Me</h2>
+  <footer>
     <a href="https://www.github.com/abukihasen" target="_blank" rel="noopener">GitHub</a>
     <a href="https://www.linkedin.com/in/abukihassen" target="_blank" rel="noopener">LinkedIn</a>
     <p>&copy; 2026 Abubekr Hassen. All rights reserved.</p>
